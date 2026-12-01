@@ -32,9 +32,8 @@ public:
             temp = temp->next;
         }
 
-        ListNode* del = temp->next;
-        temp->next = del->next;
-        delete del;
+        temp->next = temp->next->next;
+
 
         return head;
     }
