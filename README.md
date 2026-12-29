@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/oneshiikka/DSA/tree/master/0002-add-two-numbers) |
+| [0069-sqrtx](https://github.com/oneshiikka/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/oneshiikka/DSA/tree/master/0231-power-of-two) |
 ## Bit Manipulation
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/oneshiikka/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/oneshiikka/DSA/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/oneshiikka/DSA/tree/master/0704-binary-search) |
 ## Tree
 |  |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/oneshiikka/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/oneshiikka/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/oneshiikka/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/oneshiikka/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
