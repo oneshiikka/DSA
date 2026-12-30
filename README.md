@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/oneshiikka/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0169-majority-element](https://github.com/oneshiikka/DSA/tree/master/0169-majority-element) |
 | [0704-binary-search](https://github.com/oneshiikka/DSA/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/oneshiikka/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/oneshiikka/DSA/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/oneshiikka/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/oneshiikka/DSA/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/oneshiikka/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Tree
 |  |
 | ------- |
