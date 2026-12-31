@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/oneshiikka/DSA/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/oneshiikka/DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/oneshiikka/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/oneshiikka/DSA/tree/master/0231-power-of-two) |
 ## Bit Manipulation
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/oneshiikka/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/oneshiikka/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/oneshiikka/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/oneshiikka/DSA/tree/master/0344-reverse-string) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/oneshiikka/DSA/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/oneshiikka/DSA/tree/master/0169-majority-element) |
 ## Divide and Conquer
 |  |
