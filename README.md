@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/oneshiikka/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/oneshiikka/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/oneshiikka/DSA/tree/master/0344-reverse-string) |
+| [1021-remove-outermost-parentheses](https://github.com/oneshiikka/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Linked List
 |  |
 | ------- |
@@ -48,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/oneshiikka/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/oneshiikka/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/oneshiikka/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [1021-remove-outermost-parentheses](https://github.com/oneshiikka/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/oneshiikka/DSA/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/oneshiikka/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Array
 |  |
 | ------- |
