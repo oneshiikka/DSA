@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/oneshiikka/DSA/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/oneshiikka/DSA/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/oneshiikka/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/oneshiikka/DSA/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/oneshiikka/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/oneshiikka/DSA/tree/master/0078-subsets) |
 | [0169-majority-element](https://github.com/oneshiikka/DSA/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/oneshiikka/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/oneshiikka/DSA/tree/master/0704-binary-search) |
@@ -142,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/oneshiikka/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/oneshiikka/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/oneshiikka/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
